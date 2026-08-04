@@ -245,7 +245,7 @@ function toggleBilling() {
     state.billing === "monthly",
   );
   const knob = billingToggleButton.querySelector("span");
-  knob?.classList.toggle("translate-x-6", state.billing === "yearly");
+  knob?.classList.toggle("translate-x-0", state.billing === "yearly");
   renderSummary();
 }
 
